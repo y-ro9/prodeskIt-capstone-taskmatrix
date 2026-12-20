@@ -120,11 +120,11 @@ https://www.figma.com/proto/f0tfcbWIQLrpoblF2MbBfU/TaskMatrix-%E2%80%94-Sprint-1
 
 | # | Screen | Wireframe |
 |---|---|---|
-| 01 | Auth (login / register) | `docs/wireframes/01-auth*.png` |
-| 02 | Dashboard (projects) | `docs/wireframes/02-dashboard*.png` |
-| 03 | Kanban board | `docs/wireframes/03-kanban*.png` |
-| 04 | Task detail drawer | `docs/wireframes/04-task-detail*.png` |
-| 05 | Activity feed | `docs/wireframes/05-activity*.png` |
+| 01 | Auth (login / register) | ![01](docs/wireframes/01-auth*.png) |
+| 02 | Dashboard (projects) | ![02](docs/wireframes/02-dashboard*.png) |
+| 03 | Kanban board | ![03](docs/wireframes/03-kanban*.png) |
+| 04 | Task detail drawer | ![04](docs/wireframes/04-task-detail*.png) |
+| 05 | Activity feed | ![05](docs/wireframes/05-activity*.png) |
 
 Theme: dark default + light toggle.
 
@@ -151,7 +151,7 @@ prodesk-capstone-taskmatrix/
 
 | Sprint | Phase | Focus | Status |
 |---|---|---|---|
-| 13 | Blueprint | PRD · Figma · ERD · State tree · Video | 🟡 In progress |
+| 13 | Blueprint | PRD · Figma · ERD · State tree · Video | ✅ Success |
 | 14 | MVP | Auth · RBAC · Projects · Kanban DnD · Tasks | 🔒 |
 | 15 | Full CRUD | Comments · Activity · Filters · Roles · Soft delete | 🔒 |
 | 16 | AI + UX Polish | Cron · Analytics · Theme · Polish | 🔒 |
