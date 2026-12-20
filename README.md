@@ -114,7 +114,7 @@ Optimistic DnD → PATCH → rollback on error.
 ## 8. UI/UX Wireframes (Figma)
 
 🔗 **Public link (can view):**  
-https://www.figma.com/design/f0tfcbWIQLrpoblF2MbBfU/TaskMatrix-%E2%80%94-Sprint-13-Wireframes--Desktop---Mobile-?node-id=0-1&t=0HB1TkbAxz9bHzhI-1
+https://www.figma.com/proto/f0tfcbWIQLrpoblF2MbBfU/TaskMatrix-%E2%80%94-Sprint-13-Wireframes--Desktop---Mobile-?node-id=5-2&p=f&t=UK5oisgCmTyJS7j8-0&scaling=min-zoom&content-scaling=fixed&page-id=3%3A3
 
 **5 screens × desktop (1440×900) + mobile (375×812):**
 
@@ -129,6 +129,7 @@ https://www.figma.com/design/f0tfcbWIQLrpoblF2MbBfU/TaskMatrix-%E2%80%94-Sprint-
 Theme: dark default + light toggle.
 
 ## 9. Repository Structure
+```
 prodesk-capstone-taskmatrix/
 ├── README.md ← master PRD
 ├── Prompts.md ← AI query log
@@ -144,6 +145,7 @@ prodesk-capstone-taskmatrix/
 ├── sprint-16-ai-polish/
 ├── sprint-17-deploy/
 └── src/ ← Next.js app
+```
 
 ## 10. Sprint Roadmap
 
@@ -162,7 +164,7 @@ See [`Prompts.md`](./Prompts.md).
 ## 12. Getting Started
 
 ```bash
-git clone https://github.com/<username>/prodesk-capstone-taskmatrix.git
+git clone https://github.com/y-ro9/prodeskIt-capstone-taskmatrix.git
 cd prodesk-capstone-taskmatrix
 npm install
 npm run dev   # http://localhost:3000
