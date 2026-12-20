@@ -173,3 +173,11 @@ npm run dev   # http://localhost:3000
 ## 13. License
 
 MIT.
+
+---
+
+**Author:** YASH RAJ  
+
+**Track:** Fullstack (Next.js 16 + MongoDB Atlas)  
+
+**Program:** ProDesk IT — Capstone Residency
